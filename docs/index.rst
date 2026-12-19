@@ -26,6 +26,7 @@ of agents.
    guide/installation
    guide/quickstart
    guide/configuration
+   guide/customizing_internal_state_mechanisms
    guide/rule_based_household
    guide/behavioral_coherence_interventions
    guide/architecture
